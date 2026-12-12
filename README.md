@@ -54,6 +54,7 @@ I am a BCA student focused on building practical software, web applications, and
 <img width="100%" src="https://streak-stats.demolab.com/?user=souravck85-cloud&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
 
 </div>
+
 ## Contribution Snake
 
 <div align="center">
@@ -65,7 +66,6 @@ I am a BCA student focused on building practical software, web applications, and
 </div>
 
 ## Connect
-
 <div align="center">
 
 <a href="https://www.linkedin.com/in/sourav-chakraborty-55241a428?utm_source=share_via&utm_content=profile&utm_medium=member_android"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
