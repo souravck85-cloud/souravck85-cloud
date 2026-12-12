@@ -55,6 +55,16 @@ I am a BCA student focused on building practical software, web applications, and
 
 </div>
 ## Contribution Snake
+## Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/souravck85-cloud/souravck85-cloud/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/souravck85-cloud/souravck85-cloud/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/souravck85-cloud/souravck85-cloud/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
 
 <div align="center">
 
