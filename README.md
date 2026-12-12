@@ -1,10 +1,8 @@
 <div align="center">
 
-# Sourav Chakraborty
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Sourav%20Chakraborty&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=BCA%20Student%20%E2%80%A2%20Aspiring%20Software%20Developer&descAlignY=58&descSize=17" alt="Sourav Chakraborty — BCA Student, Aspiring Software Developer" />
 
-**BCA Student • Aspiring Software Developer**
-
-Building clean, practical software and web experiences — from idea to working product.
+**Building clean, practical software and web experiences — from idea to working product.**
 
 📍 West Bengal, India &nbsp;•&nbsp; 🌐 [Portfolio](https://sourav-chakraborty-portfolio.ai.studio/) &nbsp;•&nbsp; ✉️ souravck85@gmail.com
 
@@ -14,7 +12,7 @@ Building clean, practical software and web experiences — from idea to working 
 
 I am a BCA student focused on building practical software, web applications, and clean user experiences while strengthening core programming and problem-solving fundamentals.
 
-- 🎓 Pursuing BCA (Bachelor of Computer Applications) at Midnapore City College
+- 🎓 Pursuing **BCA (Bachelor of Computer Applications)** at **Midnapore City College**
 - 🚀 Currently building **TaskFlow — Smart Task Manager** and showcasing work on my portfolio
 - 💻 Focused on programming fundamentals, web development, databases, and building real-world apps
 - 🌱 Open to internships, entry-level developer roles, and collaborative projects
@@ -22,20 +20,20 @@ I am a BCA student focused on building practical software, web applications, and
 ## Tech Stack
 
 ### Languages
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
-<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
 
 ### Tools & Platforms
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
 
 ## Selected Projects
 
@@ -66,5 +64,9 @@ I am a BCA student focused on building practical software, web applications, and
 <a href="https://github.com/souravck85-cloud"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="mailto:souravck85@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 <a href="https://sourav-chakraborty-portfolio.ai.studio/"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+
+<br /><br />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" alt="Footer" />
 
 </div>
