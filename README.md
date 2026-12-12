@@ -1,82 +1,50 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:203A43,100:2C5364&height=190&section=header&text=Sourav%20Chakraborty&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=BCA%20Student%20%E2%80%A2%20Aspiring%20Software%20Developer&descAlignY=60&descSize=17" alt="Sourav Chakraborty — BCA Student, Aspiring Software Developer" />
+# Sourav Chakraborty
 
-Learning software engineering by building real projects, one commit at a time.
+**BCA Student • Aspiring Software Developer**
 
-<br />
+Building clean, practical software and web experiences — from idea to working product.
 
-<a href="https://www.linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:souravck85@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/souravck85-cloud"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-
-<br />
-
-<img src="https://komarev.com/ghpvc/?username=souravck85-cloud&style=flat-square&label=Profile%20views" alt="Profile views" />
+📍 West Bengal, India &nbsp;•&nbsp; 🌐 [Portfolio](https://sourav-chakraborty-portfolio.ai.studio/) &nbsp;•&nbsp; ✉️ souravck85@gmail.com
 
 </div>
 
 ## About Me
 
-I am a BCA student working towards a career as a Software Developer / IT professional. My focus is on the fundamentals that outlast any single framework: programming, web development, software engineering practices, and structured problem solving.
+I am a BCA student focused on building practical software, web applications, and clean user experiences while strengthening core programming and problem-solving fundamentals.
 
-I would rather ship a small, working project than collect tutorial certificates — so most of what is on this profile is coursework and personal builds that solve something concrete.
-
-- **Currently:** BCA (Bachelor of Computer Applications) — Midnapore City College `[Update: year / semester]`
-- **Main project:** Smart Bhumi (featured below) — `[Add: one-line description]`
-- **Focus areas:** Programming fundamentals, web development, databases, problem solving
-- **Looking for:** Software development internships and entry-level developer roles
-- **Open to:** Collaboration on beginner-friendly open-source projects
+- 🎓 Pursuing BCA (Bachelor of Computer Applications) at Midnapore City College
+- 🚀 Currently building **TaskFlow — Smart Task Manager** and showcasing work on my portfolio
+- 💻 Focused on programming fundamentals, web development, databases, and building real-world apps
+- 🌱 Open to internships, entry-level developer roles, and collaborative projects
 
 ## Tech Stack
 
 ### Languages
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
 <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
 <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
 
-### Web
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-
-### Databases
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-
-### Tools
+### Tools & Platforms
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="Visual Studio Code" />
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VS Code" />
 
-These are the technologies I have actually worked with in coursework and projects. Anything new gets added here only once I have shipped something with it.
+## Selected Projects
 
-## Featured Project — Smart Bhumi
-
-`[Add: one or two sentences on the problem Smart Bhumi solves and who it is for.]`
-
-- **What it does:** `[Add: the 2–3 core things a user can do in the app]`
-- **Stack:** `[Add: languages, frameworks, database you actually used]`
-- **Role:** `[Add: solo project / team of N — your part]`
-- **Status:** `[Add: in development / completed / coursework]`
-- **Repository:** `https://github.com/souravck85-cloud/Smart-Bhumi` `[Update: exact repo URL]`
-
-### Highlights
-- `[Add: one concrete thing that works — e.g. "farmer records are stored in MySQL and searchable by plot number"]`
-- `[Add: one technical decision you made and why]`
-- `[Add: one thing you learned while building it]`
-
-## Other Projects
-
-| Project | Description | Stack | Link |
+| Project | What it is | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| `[Project name]` | `[One line: what it does]` | `[Tech used]` | `[Repo URL]` |
-| `[Project name]` | `[One line: what it does]` | `[Tech used]` | `[Repo URL]` |
+| **TaskFlow — Smart Task Manager** | Helps students and users across any stream set reminders for tasks and study schedules, get on-time notifications, and receive alerts when a task becomes due. | Web App • AI Studio | [Live](https://taskflow-smart-task-manager.ai.studio/) |
+| **Developer Portfolio** | Personal portfolio website highlighting background, projects, skills, and contact details. | Web App • AI Studio | [Live](https://sourav-chakraborty-portfolio.ai.studio/) |
 
-> Keep only projects whose code is public and that you can explain line by line in an interview.
-
-## GitHub Activity
+## GitHub Stats
 
 <div align="center">
 
@@ -87,14 +55,16 @@ These are the technologies I have actually worked with in coursework and project
 
 <img width="100%" src="https://streak-stats.demolab.com/?user=souravck85-cloud&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
 
-<br />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=souravck85-cloud&theme=tokyo-night" alt="Contribution graph" />
-
 </div>
 
-## Currently Learning
+## Connect
 
-| Area | What exactly |
-| :--- | :--- |
-| **Programming** | `[Add: e.g. data structures and algorithms in Java — arrays, strings, recursion
+<div align="center">
+
+<a href="https://www.linkedin.com/in/sourav-chakraborty-55241a428?utm_source=share_via&utm_content=profile&utm_medium=member_android"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/sourav__chakraborty_01/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://github.com/souravck85-cloud"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="mailto:souravck85@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://sourav-chakraborty-portfolio.ai.studio/"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+
+</div>
