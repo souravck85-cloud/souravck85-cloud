@@ -54,6 +54,18 @@ I am a BCA student focused on building practical software, web applications, and
 <img width="100%" src="https://streak-stats.demolab.com/?user=souravck85-cloud&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
 
 </div>
+## Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/souravck85-cloud/souravck85-cloud/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/souravck85-cloud/souravck85-cloud/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/souravck85-cloud/souravck85-cloud/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
+
 
 ## Connect
 
